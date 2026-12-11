@@ -77,5 +77,5 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:3/4;border-radius:18px;
 })();
 </script></body></html>
 """
-components.html(game, height=660, scrolling=False)
+components.html(game, height=850, scrolling=False)
 st.caption("Built with Python and Streamlit. Original desktop version uses Pygame.")
